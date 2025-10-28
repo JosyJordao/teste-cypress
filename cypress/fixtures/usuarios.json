@@ -1,0 +1,19 @@
+{
+    "usuarios": [
+
+    {"name": "Ana Clara Souza", "email": "ana.clara@example.com", "password": "Senha123!"},
+    {"name": "Bruno Henrique Lima", "email": "bruno.henrique@example.com", "password": "Qwerty#2025"},
+    {"name": "Carla Mendes", "email": "carla.mendes@example.com", "password": "Pass@2024"},
+    {"name": "Diego Alves", "email": "diego.alves@example.com", "password": "Alves!789"},
+    {"name": "Eduarda Ribeiro", "email": "eduarda.ribeiro@example.com", "password": "EduRibeiro1"},
+    {"name": "Felipe Costa", "email": "felipe.costa@example.com", "password": "Costa_2025"},
+    {"name": "Gabriela Prado", "email": "gabriela.prado@example.com", "password": "Gabi#321"},
+    {"name": "Henrique Barbosa", "email": "henrique.barbosa@example.com", "password": "Hb2025!"},
+    {"name": "Isabela Nunes", "email": "isabela.nunes@example.com", "password": "Isa.Nunes9"},
+    {"name": "João Pedro Ramos", "email": "joao.pedro@example.com", "password": "JPRamos@7"},
+    {"name": "Karla Ferreira", "email": "karla.ferreira@example.com", "password": "KFerreira22"},
+    {"name": "Lucas Martins", "email": "lucas.martins@example.com", "password": "Luca$M85"},
+    {"name": "Mariana Gomes", "email": "mariana.gomes@example.com", "password": "MariGomes!1"}
+      
+    ]
+  }
